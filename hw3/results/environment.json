@@ -1,0 +1,15 @@
+{
+  "python": "3.12.16",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.6.1",
+    "scikit-image": "0.25.2",
+    "Pillow": "11.2.1",
+    "matplotlib": "3.10.3",
+    "reportlab": "4.4.1",
+    "threadpoolctl": "3.6.0"
+  }
+}

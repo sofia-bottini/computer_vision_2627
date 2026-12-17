@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "max_side": 160,
+  "sample_size": 1200,
+  "k_grid": [
+    6,
+    8,
+    12
+  ],
+  "lambda_grid": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "boundary_tolerance_px": 2,
+  "kmeans": {
+    "n_init": 3,
+    "max_iter": 100,
+    "tol": 0.0001
+  },
+  "gmm": {
+    "n_init": 2,
+    "max_iter": 100,
+    "tol": 0.001,
+    "reg_covar": 1e-06
+  }
+}

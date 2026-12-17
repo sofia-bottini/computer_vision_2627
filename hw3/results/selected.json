@@ -1,0 +1,7 @@
+{
+  "k": 6,
+  "spatial_weight": 0.5,
+  "validation_mean_ari": 0.2776640409172988,
+  "config_hash": "93783ef3d35816f0ffacc37ebddb5142592b05619fa4b61a878659b48c7f0581",
+  "selection_rule": "Maximum mean ARI over all six variants; ties favor smaller k and lambda."
+}
