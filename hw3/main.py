@@ -9,4 +9,3 @@ if __name__ == "__main__":
     run_step(["run.py", "validate"])
     run_step(["run.py", "test"])
     run_step(["figures.py"])
-    print("\nFinito! Controlla results/report.pdf")
